@@ -8,6 +8,12 @@ Everything runs on a realistic **synthetic** data set for a fictional 7-zone cer
 
 ---
 
+## Try the first exercise
+
+For a first look, open the [Excel lesson](course/phase-0-foundations/week-01-excel-basics.md) and the [synthetic downtime log](data/week01/shift_downtime_log.csv). Use the sample records to compare lost minutes across shifts. For the complete course, begin with [Week 0](course/week-00-setup.md).
+
+Keep employer exports and identifiable work records off this public site. Use the fictional line for examples, screenshots and portfolio work.
+
 ## Getting started
 
 You only need one link: **https://griminal01.github.io/Learning-Data/**
